@@ -5916,3 +5916,106 @@ a {
     }
 
 }
+
+
+/* =========================================
+   KONTAKT – SOCIAL MEDIA
+========================================= */
+
+.contact-social-section {
+    margin-top: 45px;
+    padding: 40px;
+    background: #1b1b1b;
+    border: 1px solid #333333;
+    border-radius: 8px;
+}
+
+.contact-social-section h2 {
+    color: #ffffff;
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.contact-social-description {
+    color: #bbbbbb;
+    font-size: 21px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+
+/* SOCIAL MEDIA BUTTONS */
+
+.contact-social-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.contact-social-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex: 1;
+    padding: 15px 25px;
+    background: #75120c;
+    color: #ffffff;
+    border: 2px solid #75120c;
+    border-radius: 5px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.contact-social-button:hover {
+    background: #d62828;
+    border-color: #d62828;
+    color: #ffffff;
+}
+
+.contact-social-button:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 4px;
+}
+
+
+/* SOCIAL MEDIA ICONS */
+
+.contact-social-button svg {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+
+/* MOBILE ANSICHT */
+
+@media (max-width: 600px) {
+
+    .contact-social-section {
+        padding: 25px;
+    }
+
+    .contact-social-section h2 {
+        font-size: 28px;
+    }
+
+    .contact-social-description {
+        font-size: 19px;
+        margin-bottom: 25px;
+    }
+
+    .contact-social-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .contact-social-button {
+        width: 100%;
+    }
+
+}
